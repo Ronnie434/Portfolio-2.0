@@ -115,7 +115,7 @@ export function ProjectsGrid() {
             )
           case "Mobile":
             return project.tech.some(tech => 
-              ["React Native", "Flutter", "Swift"].includes(tech)
+              ["React Native", "Flutter", "Swift", "iOS", "Android"].includes(tech)
             )
           case "DevOps":
             return project.tech.some(tech => 
