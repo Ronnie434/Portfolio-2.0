@@ -17,6 +17,14 @@ const projects: Project[] = [
     featured: true
   },
   {
+    id: "3",
+    title: "Steppybara",
+    description: "Free step counter and pedometer for iPhone and Android with a virtual pet that moves when you move. It rests when you sit, strolls when you walk, zooms when you run, and celebrates when you hit your daily goal. Includes streaks, a goal calendar, shareable goal cards, and Apple Health and Health Connect sync, with no account, ads, or tracking.",
+    tech: ["iOS", "Android", "Apple Health", "Health Connect"],
+    live: "https://steppybara.com",
+    featured: true
+  },
+  {
     id: "9",
     title: "Renvo",
     description: "Smart expense tracker with monthly summaries, renewal reminders, analytics dashboard, and synchronized data across devices via Supabase.",
@@ -42,15 +50,6 @@ const projects: Project[] = [
     github: "https://github.com/Ronnie434/AI-Companion",
     live: "https://asteron.app",
     featured: false
-  },
-  {
-    id: "3",
-    title: "AI Content Generator",
-    description: "SaaS application that generates marketing content using OpenAI API. Features include user authentication, subscription management, and content optimization.",
-    tech: ["Next.js", "Prisma", "OpenAI", "Stripe", "PostgreSQL"],
-    github: "https://github.com/Ronnie434/AI-Content-Generator",
-    // live: "https://ai-content.ronakpatel.dev",
-    featured: true
   },
   {
     id: "1",
