@@ -16,11 +16,10 @@ const featuredProjects = [
   },
   {
     id: "2",
-    title: "Investment Portfolio Tracker",
-    description: "Comprehensive investment portfolio tracker that fetches and displays Robinhood personal investment data including stocks, options, dividends, and advanced analytics with real-time monitoring.",
-    tech: ["Next.js", "TypeScript", "Node.js", "Python", "PostgreSQL", "Redis", "Prisma"],
-    github: "https://github.com/Ronnie434/IPT",
-    live: "https://ipt-gilt.vercel.app",
+    title: "Steppybara",
+    description: "Free step counter and pedometer for iPhone and Android with a virtual pet that moves when you move. It rests when you sit, strolls when you walk, zooms when you run, and celebrates when you hit your daily goal. Includes streaks, a goal calendar, shareable goal cards, and Apple Health and Health Connect sync, with no account, ads, or tracking.",
+    tech: ["iOS", "Android", "Apple Health", "Health Connect"],
+    live: "https://steppybara.com",
     featured: true
   },
   {
